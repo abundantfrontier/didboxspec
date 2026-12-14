@@ -1,12 +1,12 @@
-# didbox402 Protocol Specification (v0.9.1)
+# didboxspec Protocol Specification (v0.9.1)
 
-**didbox402** is an agent-native open protocol for ephemeral, paid, and verifiable storage. It facilitates trustless data handoff between autonomous entities using Decentralized Identifiers (DIDs) and micropayments.
+**didboxspec** is an agent-native open protocol for ephemeral, paid, and verifiable storage. It facilitates trustless data handoff between autonomous entities using Decentralized Identifiers (DIDs) and micropayments.
 
 ---
 
 ## 0. Protocol vs. Product
 
-This document defines the **didbox402 Protocol**. It specifies the mandatory rules for authentication, economics, and storage that any compliant implementation MUST follow.
+This document defines the **didboxspec Protocol**. It specifies the mandatory rules for authentication, economics, and storage that any compliant implementation MUST follow.
 
 **Commercial products** (such as specialized hosting nodes or agent platforms) build on top of this protocol. Products MAY offer additional features (UI, dashboards, multi-chain rails) as long as they maintain compatibility with the core spec defined here.
 
@@ -32,7 +32,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 ## 3. Authentication (The Shield)
 
-Every request to a didbox402 node MUST be authenticated via DID signatures with temporal binding.
+Every request to a didboxspec node MUST be authenticated via DID signatures with temporal binding.
 
 ### 3.1 Supported Identity
 - **did:key:** Compliance requires support for **Ed25519 (z6Mk)** identities.
@@ -71,7 +71,7 @@ Every signature MUST be unique and temporally bound.
 
 ## 4. Economics (The Rail)
 
-didbox402 nodes MUST enforce resource allocation using a **`billing_mode`** advertised in discovery:
+didboxspec nodes MUST enforce resource allocation using a **`billing_mode`** advertised in discovery:
 
 | `billing_mode` | Settlement |
 |----------------|------------|
@@ -454,7 +454,7 @@ The `/.well-known/didbox-configuration` endpoint **MUST** be publicly accessible
 - Clients MUST ignore unknown fields.
 - Path templates use OpenAPI-style `{param}` (not `:param`).
 
-A machine-readable **OpenAPI 3.1** description of the full protocol is available at `docs/didbox402-openapi.yaml`. Implementers are strongly encouraged to use it for client and server generation.
+A machine-readable **OpenAPI 3.1** description of the full protocol is available at `docs/didboxspec-openapi.yaml`. Implementers are strongly encouraged to use it for client and server generation.
 
 ### 7.2 Node Identity (Optional)
 
@@ -480,7 +480,7 @@ Nodes **MAY** publish an optional `node_identity` in discovery for operator repu
 
 ## 8. Versioning & Compatibility
 
-didbox402 follows semantic versioning for the protocol.
+didboxspec follows semantic versioning for the protocol.
 
 ### 8.1 Backward Compatibility
 - **Minor Updates:** MUST remain backward compatible with existing clients.

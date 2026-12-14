@@ -27,7 +27,7 @@ If applicable, add screenshots or logs to help explain your problem.
  - OS: [e.g. macOS]
  - Browser: [e.g. Chrome]
  - Node Version: [e.g. 20.x]
- - didbox402 Version: [e.g. v0.6.1]
+ - didboxspec Version: [e.g. v0.6.1]
 
 **Additional context**
 Add any other context about the problem here.

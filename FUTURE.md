@@ -1,6 +1,6 @@
 # Future Directions & Open Questions
 
-This document captures strategic questions and potential directions for **didbox402** that go beyond the current scope of the protocol (as of v0.9.0). These topics are intended as areas for future exploration rather than committed roadmap items.
+This document captures strategic questions and potential directions for **didboxspec** that go beyond the current scope of the protocol (as of v0.9.0). These topics are intended as areas for future exploration rather than committed roadmap items.
 
 **Last reviewed:** 2026-06-22
 
@@ -8,10 +8,10 @@ This document captures strategic questions and potential directions for **didbox
 
 ## Core Foundation: Client-Driven Key Management
 
-**A foundational principle of didbox402 is that key management is always client-driven.**
+**A foundational principle of didboxspec is that key management is always client-driven.**
 
 The protocol is explicitly designed so that:
-1.  **Nodes hold no decryption keys:** Ciphertext stored on didbox402 is opaque to the node operator.
+1.  **Nodes hold no decryption keys:** Ciphertext stored on didboxspec is opaque to the node operator.
 2.  **Nodes hold no signing keys for agents:** Identity is proven via DID signatures generated exclusively by the client/agent.
 3.  **No Server-Side Key Escrow:** The protocol does not support or provide any mechanism for server-side key storage or recovery.
 
@@ -31,7 +31,7 @@ Revisit server-side portability mechanisms only if implementors request them wit
 
 **How much (if any) federation should the core protocol support versus leaving to commercial layers?**
 
-didbox402 is currently designed around independent nodes. However, as adoption grows, there may be value in allowing nodes to interoperate in limited ways.
+didboxspec is currently designed around independent nodes. However, as adoption grows, there may be value in allowing nodes to interoperate in limited ways.
 
 ### Key Questions
 - Should the protocol define any mechanisms for nodes to discover or communicate with each other?
@@ -92,7 +92,7 @@ These topics are tracked for future design work. Commercial operator input is hi
 
 **How can the protocol support different classes of storage or deterministic compute services without breaking backward compatibility?**
 
-didbox402 is designed to treat "Storage" as a generic resource lease. This model naturally extends to other types of agent-centric services.
+didboxspec is designed to treat "Storage" as a generic resource lease. This model naturally extends to other types of agent-centric services.
 
 ### Tiered Storage Classes
 A node could offer different performance or persistence tiers (e.g., `standard`, `mem-cache`, `encrypted-db`).
@@ -147,4 +147,4 @@ Phase 1 (v0.9.0) delivers per-node `billing_mode`, API-key entitlement, and a se
 
 ## How to Contribute to These Discussions
 
-Feedback and ideas on these topics are welcome. As didbox402 matures, these questions may evolve into more concrete proposals or extensions. For now, they are documented as open areas of exploration to guide long-term thinking.
+Feedback and ideas on these topics are welcome. As didboxspec matures, these questions may evolve into more concrete proposals or extensions. For now, they are documented as open areas of exploration to guide long-term thinking.

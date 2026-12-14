@@ -22,7 +22,7 @@ function l402ProofFromChallenge(wwwAuth: string): string | null {
   return `L402 ${macaroon}:${'deadbeef'.repeat(8)}`;
 }
 
-describe('didbox402: L402 (Lightning) Conformance', () => {
+describe('didboxspec: L402 (Lightning) Conformance', () => {
   test('Returns proper L402 402 challenge when making an unpaid request', async () => {
     const body = storePayload('test-l402');
     const res = await signedFetch('/store', { method: 'POST', body });

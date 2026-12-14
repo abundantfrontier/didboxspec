@@ -1,8 +1,14 @@
 # Changelog
 
-All notable changes to the **didbox402** protocol and reference implementation will be documented in this file.
+All notable changes to the **didboxspec** protocol and reference implementation will be documented in this file.
 
 ## [Unreleased]
+
+### Renamed
+- The project and specification were renamed from **didbox402** to **didboxspec**, because the protocol has grown beyond HTTP 402 payments (HTTP 402, x402 and L402 remain payment rails; entitlement mode needs none of them).
+- Repository: `abundantfrontier/didbox402` is now `abundantfrontier/didboxspec` (GitHub redirects the old name).
+- OpenAPI file renamed: `docs/didbox402-openapi.yaml` -> `docs/didboxspec-openapi.yaml`.
+- Deployed Cloudflare resource names (worker, D1, R2) and the `didbox402.org` domain are unchanged for now and will move in a separate migration.
 
 ## [0.9.1] - 2026-06-23
 
@@ -72,7 +78,7 @@ All notable changes to the **didbox402** protocol and reference implementation w
 
 ### Documentation & Guidance (carried from post-v0.7.0 work)
 
-- Added new design document: **[Privacy-Preserving Paid Content Distribution](docs/designs/paid-content-distribution-pattern.md)** — Documents the recommended pattern of performing payments off-protocol (directly between buyer and seller) while using didbox402 only for private delivery of encrypted content. Includes legal, uplifting use cases focused on independent journalism & research, professional knowledge products, research datasets, and creative assets. Emphasizes alignment with core privacy and "ghost provider" principles.
+- Added new design document: **[Privacy-Preserving Paid Content Distribution](docs/designs/paid-content-distribution-pattern.md)** — Documents the recommended pattern of performing payments off-protocol (directly between buyer and seller) while using didboxspec only for private delivery of encrypted content. Includes legal, uplifting use cases focused on independent journalism & research, professional knowledge products, research datasets, and creative assets. Emphasizes alignment with core privacy and "ghost provider" principles.
 - Added significant operational guidance for production node operators in the [Implementer's Guide](docs/implementer-guide.html):
   - Background purge / janitor strategies at scale (Durable Object alarms, Workflows, external schedulers, etc.)
   - Replay protection store lifecycle management, with specific notes on `used_payments` table growth and the need for periodic cleanup
@@ -139,7 +145,7 @@ All notable changes to the **didbox402** protocol and reference implementation w
 
 ### Added
 - **Formal Open Protocol Release:** Upgraded the project from a reference prototype to a verifiable open protocol.
-- **Implementer's Guide:** Created a comprehensive guide for building compatible didbox402 nodes on any cloud or local infrastructure.
+- **Implementer's Guide:** Created a comprehensive guide for building compatible didboxspec nodes on any cloud or local infrastructure.
 - **Standalone Conformance Suite:** Extracted protocol tests into the `@didbox/conformance` package for third-party implementation testing.
 - **Capability Discovery:** Added `GET /.well-known/didbox-configuration` for agents to discover node limits and supported rails autonomously.
 - **Structured Error Handling:** Standardized error codes (401, 402, 403, 410, 413) across the protocol.

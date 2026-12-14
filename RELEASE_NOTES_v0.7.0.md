@@ -1,4 +1,4 @@
-# didbox402 v0.7.0 Release Notes
+# didboxspec v0.7.0 Release Notes
 
 **Release Date:** 2026-05-15  
 **Status:** Ready for Release

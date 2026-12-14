@@ -1,17 +1,17 @@
 openapi: 3.1.0
 info:
-  title: didbox402 Protocol API
+  title: didboxspec Protocol API
   version: 0.9.1
   description: |
     Agent-native open protocol for ephemeral, paid, and verifiable storage.
     All requests (except discovery) MUST be authenticated using DID signatures with temporal binding.
   license:
     name: MIT
-    url: https://github.com/didbox/didbox402/blob/main/LICENSE
+    url: https://github.com/abundantfrontier/didboxspec/blob/main/LICENSE
 
 servers:
   - url: https://your-node.example.com
-    description: Production didbox402 node
+    description: Production didboxspec node
 
 tags:
   - name: Discovery

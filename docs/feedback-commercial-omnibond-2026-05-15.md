@@ -6,7 +6,7 @@
 
 ## Summary
 
-The didboxpro team (building a production-grade commercial didbox402 node) has provided detailed, constructive feedback after reviewing the v0.7.0 specification and documentation.
+The didboxpro team (building a production-grade commercial didboxspec node) has provided detailed, constructive feedback after reviewing the v0.7.0 specification and documentation.
 
 They are actively aligning their implementation with v0.7.0 and have identified several areas where the spec is clear for reference implementations but requires additional guidance or clarification for **commercial, multi-node, high-availability deployments**.
 
@@ -63,7 +63,7 @@ This issue summarizes their key questions and requests.
 
 **Link to original feedback document:** (attach or link the full Omnibond feedback)
 
-This is excellent, high-signal feedback from a team building a real commercial product. Their input will help make didbox402 more robust for production use cases.
+This is excellent, high-signal feedback from a team building a real commercial product. Their input will help make didboxspec more robust for production use cases.
 
 ---
 

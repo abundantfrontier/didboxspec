@@ -1,6 +1,6 @@
-# didbox402 Public Roadmap
+# didboxspec Public Roadmap
 
-This roadmap outlines the planned evolution of the **didbox402** protocol and reference implementation.
+This roadmap outlines the planned evolution of the **didboxspec** protocol and reference implementation.
 
 ## Current Milestone: v0.9.1 (Panel Review Fixes)
 **Status:** Released
@@ -66,12 +66,12 @@ This phase introduces a client-orchestrated migration flow using a signed **Migr
 4.  **Reference Implementations:** Additional platforms (AWS Lambda + S3, standard Node.js + MinIO).
 
 ## Long-Term Vision (v1.0.0 and beyond)
-**Goal:** A global, decentralized network of didbox402 nodes powering the agentic economy.
+**Goal:** A global, decentralized network of didboxspec nodes powering the agentic economy.
 
 For a detailed exploration of strategic questions and potential directions, see **[FUTURE.md](FUTURE.md)**.
 
 ### Focus Areas:
-- **Registry & Discovery:** Decentralized discovery of didbox402 nodes and their configurations.
+- **Registry & Discovery:** Decentralized discovery of didboxspec nodes and their configurations.
 - **Advanced Privacy:** Integration of Zero-Knowledge Proofs (ZKPs) for truly anonymous storage retrieval.
 - **Global Liquidity:** Unified payment settlement across hundreds of niche and mainstream financial rails.
 - **Group Communication:** Client-side patterns and potential future protocol support for secure multi-party / group state while maintaining cryptographic sovereignty (see `docs/designs/group-communication-design.md`).

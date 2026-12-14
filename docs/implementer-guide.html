@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>didbox402 (v0.9.1) | Implementer's Guide</title>
+    <title>didboxspec (v0.9.1) | Implementer's Guide</title>
     <style>
         body { font-family: -apple-system, system-ui, sans-serif; line-height: 1.6; color: #111; max-width: 800px; margin: 0 auto; padding: 40px 20px; background: #f0f2f5; }
         .container { background: #ffffff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-top: 8px solid #007aff; }
@@ -28,14 +28,14 @@
     <div class="container">
         <a href="index.html" class="back-link">← Index</a>
         <h1>Implementer's Guide <span style="font-size: 0.5em; opacity: 0.7;">v0.9.1</span></h1>
-        <p><strong>Normative spec:</strong> <a href="../PROTOCOL.md">PROTOCOL.md v0.9.1</a> · <code>docs/didbox402-openapi.yaml</code> · <code>docs/threat-model.html</code></p>
+        <p><strong>Normative spec:</strong> <a href="../PROTOCOL.md">PROTOCOL.md v0.9.1</a> · <code>docs/didboxspec-openapi.yaml</code> · <code>docs/threat-model.html</code></p>
         <p><strong>New in v0.9.x:</strong> Per-node <code>billing_mode</code> (<code>micropayment</code> | <code>entitlement</code>), enterprise API-key billing for internal installs, profile-based conformance gauntlets, and client-only cross-node movement (server migration removed in v0.8.0).</p>
 
-        <p>This guide provides a comprehensive technical blueprint for teams building <strong>didbox402-compatible</strong> servers or clients. It outlines the mandatory invariants required to claim protocol compliance.</p>
+        <p>This guide provides a comprehensive technical blueprint for teams building <strong>didboxspec-compatible</strong> servers or clients. It outlines the mandatory invariants required to claim protocol compliance.</p>
 
         <section id="introduction">
             <h2>1. Introduction</h2>
-            <p><strong>didbox402</strong> is a protocol for ephemeral, paid, and verifiable storage. It is designed for autonomous agents that need to hand off state or communicate securely without persistent accounts.</p>
+            <p><strong>didboxspec</strong> is a protocol for ephemeral, paid, and verifiable storage. It is designed for autonomous agents that need to hand off state or communicate securely without persistent accounts.</p>
             
             <div class="note">
                 <strong>Protocol vs Product:</strong> The core protocol defines how agents authenticate, pay, and store data. Commercial products build on this by providing high-availability hosting, multi-chain payment support, or advanced audit tools.
@@ -113,7 +113,7 @@ app.post('/store', async (c) => {
 export default app;</code></pre>
 
             <h3>Example: Custom Node.js Client (Manual 402 Handling)</h3>
-            <p>This example shows how to interact with a didbox402 node without using the automated SDK interceptors.</p>
+            <p>This example shows how to interact with a didboxspec node without using the automated SDK interceptors.</p>
             <pre><code>import { signRequest } from '@didbox/sdk-crypto';
 
 const MY_DID = "did:key:z6Mk...";
@@ -201,7 +201,7 @@ console.log("New storage ID:", result.newStorageId);</code></pre>
         <section id="client-sdk-guidance">
             <h2>Client SDK Guidance and Recommendations</h2>
 
-            <p>didbox402 is intentionally a <strong>client-heavy protocol</strong>. The server is deliberately kept simple and stateless so that providers remain commodity infrastructure. Most intelligence, resilience, and ergonomics therefore live in client libraries and SDKs.</p>
+            <p>didboxspec is intentionally a <strong>client-heavy protocol</strong>. The server is deliberately kept simple and stateless so that providers remain commodity infrastructure. Most intelligence, resilience, and ergonomics therefore live in client libraries and SDKs.</p>
 
             <p>The normative (mandatory) client behaviors are defined in PROTOCOL.md §9.1. The following section describes what high-quality client SDKs <strong>SHOULD</strong> provide on top of the core protocol. These recommendations are not required for basic protocol compliance, but they are necessary for a usable agent and developer experience.</p>
 
@@ -319,7 +319,7 @@ console.log("New storage ID:", result.newStorageId);</code></pre>
             <h3>Group Communication (Exploratory / Future Direction)</h3>
             <p><strong>Note:</strong> This is an exploratory client-side pattern, intended for post-v0.7.0 use cases. It does not require any server-side changes.</p>
             <p>For secure group chat or shared workspaces across multiple DIDs while keeping the server blind, see the design document:</p>
-            <p><a href="designs/group-communication-design.md">Group Communication Design on didbox402</a></p>
+            <p><a href="designs/group-communication-design.md">Group Communication Design on didboxspec</a></p>
             <p>This approach uses individual DIDs for signing (provenance) + a shared symmetric group key for encryption. No server-side changes are required.</p>
 
             <h3>Client-Side Resilience Patterns (Deletion and Expiry)</h3>
@@ -328,7 +328,7 @@ console.log("New storage ID:", result.newStorageId);</code></pre>
             <p>This pattern requires no changes to the server or protocol and is especially relevant for group communication and long-lived agent handoffs.</p>
 
             <h3>Paid Content Distribution (Off-Protocol Payments)</h3>
-            <p>Many legitimate commercial use cases involve creators or publishers monetizing digital content while preserving privacy for both buyer and seller. The recommended approach keeps the actual payment outside of didbox402 (direct between the parties) and uses the protocol only for private delivery of the encrypted content. This model avoids turning storage nodes into financial intermediaries and aligns with the protocol’s core privacy principles.</p>
+            <p>Many legitimate commercial use cases involve creators or publishers monetizing digital content while preserving privacy for both buyer and seller. The recommended approach keeps the actual payment outside of didboxspec (direct between the parties) and uses the protocol only for private delivery of the encrypted content. This model avoids turning storage nodes into financial intermediaries and aligns with the protocol’s core privacy principles.</p>
             <p>For details and recommended patterns, see:</p>
             <p><a href="designs/paid-content-distribution-pattern.md">Privacy-Preserving Paid Content Distribution</a></p>
             <p>Example use cases include independent journalism and research, professional knowledge products, research datasets, and creative assets.</p>

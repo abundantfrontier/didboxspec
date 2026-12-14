@@ -58,7 +58,7 @@ export class AlbyProvider implements LightningProvider {
         },
         body: JSON.stringify({
           amount: amountSats,
-          description: description || 'didbox402 storage lease',
+          description: description || 'didboxspec storage lease',
         }),
       });
     } catch (err) {

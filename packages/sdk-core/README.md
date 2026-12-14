@@ -1,6 +1,6 @@
 # @didbox/sdk-core
 
-The core TypeScript client library for interacting with the **didbox402** protocol.
+The core TypeScript client library for interacting with the **didboxspec** protocol.
 
 ## Features
 - **Stateless Auth:** Automatically handles DID signing and temporal binding headers.

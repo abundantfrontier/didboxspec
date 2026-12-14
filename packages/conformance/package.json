@@ -1,7 +1,7 @@
 {
   "name": "@didbox/conformance",
   "version": "0.9.1",
-  "description": "Protocol Conformance Suite for didbox402",
+  "description": "Protocol Conformance Suite for didboxspec",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {

@@ -1,3 +1,6 @@
+# NOTE: the project/spec was renamed from "didbox402" to "didboxspec". The Cloudflare resource names below
+# (worker, D1, R2) intentionally keep the legacy "didbox402" prefix so the existing deployment keeps working.
+# Renaming them requires a deliberate data migration.
 # Production example — entitlement billing (v0.9.1)
 # Copy to wrangler.entitlement.toml (or your deploy config) and fill in secrets.
 # Deploy: wrangler deploy --config wrangler.entitlement.toml

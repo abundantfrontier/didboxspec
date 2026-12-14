@@ -83,9 +83,9 @@ const program = new Command();
 
 program
   .name('didbox-conformance')
-  .description(`Official Protocol Conformance Suite for didbox402 (v${VERSION})`)
+  .description(`Official Protocol Conformance Suite for didboxspec (v${VERSION})`)
   .version(VERSION)
-  .requiredOption('-u, --url <url>', 'Base URL of the didbox402 node (micropayment profile)')
+  .requiredOption('-u, --url <url>', 'Base URL of the didboxspec node (micropayment profile)')
   .option(
     '-p, --profile <profile>',
     'Conformance profile: core | micropayment | enterprise-internal | all',
@@ -122,7 +122,7 @@ program
     }
 
     if (!options.json && !options.dryRun) {
-      console.log(`\n🚀 didbox402 Conformance Suite v${VERSION}`);
+      console.log(`\n🚀 didboxspec Conformance Suite v${VERSION}`);
       console.log(`Profile: ${profile}`);
       console.log(`Target: ${env.DIDBOX_URL}`);
       if (env.DIDBOX_ENTITLEMENT_URL) {

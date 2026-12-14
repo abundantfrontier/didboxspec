@@ -2,7 +2,7 @@ import { DidBoxClient } from '../packages/sdk-core/src';
 import { createKeypair, signRequest } from '../packages/sdk-crypto/src';
 
 async function demo() {
-  console.log('--- didbox402 v0.2.0 Modular SDK Demo ---');
+  console.log('--- didboxspec v0.2.0 Modular SDK Demo ---');
 
   // 1. Create a real Ed25519 DID
   const sender = await createKeypair();
