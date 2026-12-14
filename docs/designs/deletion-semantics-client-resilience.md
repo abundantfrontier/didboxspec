@@ -13,15 +13,15 @@
 
 ## 1. The Fundamental Limit
 
-Once a client hands ciphertext to a didbox402 node, the node (or any party who can read its storage backend) can make a copy. There is no cryptographic mechanism that can force an arbitrary remote host to forget bytes it has seen.
+Once a client hands ciphertext to a didboxspec node, the node (or any party who can read its storage backend) can make a copy. There is no cryptographic mechanism that can force an arbitrary remote host to forget bytes it has seen.
 
-This is not a flaw in didbox402 — it is a fundamental property of giving data to an untrusted party for storage. Any system that claims "we can prove we deleted your data" after you have given them a usable copy is either:
+This is not a flaw in didboxspec — it is a fundamental property of giving data to an untrusted party for storage. Any system that claims "we can prove we deleted your data" after you have given them a usable copy is either:
 
 - Using trusted hardware / confidential computing (TEE) that the client must still trust, or
 - Using legal/compliance language that does not correspond to technical reality, or
 - Lying.
 
-**didbox402 makes no such claim.** The protocol requires best-effort timely deletion on lease expiry (or explicit client delete), but deletion is an operational obligation, not a verifiable cryptographic event.
+**didboxspec makes no such claim.** The protocol requires best-effort timely deletion on lease expiry (or explicit client delete), but deletion is an operational obligation, not a verifiable cryptographic event.
 
 ---
 
@@ -33,7 +33,7 @@ Provider trust does not disappear. A malicious or negligent operator can still:
 - Retain copies for later use, sale, or under legal compulsion
 - Make false claims about having performed deletion
 
-The didbox402 model narrows the scope of what must be trusted to the following known properties:
+The didboxspec model narrows the scope of what must be trusted to the following known properties:
 
 - The provider never receives decryption keys and never sees plaintext (client-side encryption is mandatory).
 - Historical data can only become readable after the client has discarded its keys if the client itself previously leaked the plaintext or keys.
@@ -84,7 +84,7 @@ This moves part of the enforcement into economic incentives. It requires an arbi
 - Zero-knowledge proofs that a storage system no longer contains a record for a given ciphertext hash.
 - Time-locked encryption where the client only ever gave the server material that becomes useless after a certain date without client action.
 
-These are heavyweight, add latency/cost, and still ultimately require trusting the TEE manufacturer or the ZK circuit. They are appropriate only for the highest-stakes use cases and are out of scope for the core didbox402 protocol in the near term.
+These are heavyweight, add latency/cost, and still ultimately require trusting the TEE manufacturer or the ZK circuit. They are appropriate only for the highest-stakes use cases and are out of scope for the core didboxspec protocol in the near term.
 
 ---
 
@@ -165,7 +165,7 @@ This is **not required** for v0.7.x or v0.8. It can remain an operator best prac
 
 **Conclusion**
 
-didbox402 deliberately keeps deletion as an operational + reputational obligation rather than pretending it can be cryptographically enforced after the client has surrendered the bytes. This is honest.
+didboxspec deliberately keeps deletion as an operational + reputational obligation rather than pretending it can be cryptographically enforced after the client has surrendered the bytes. This is honest.
 
 The compensating strengths — client-side encryption, easy migration, narrow trust, and especially client-controlled redundancy — make the overall system more trustworthy for privacy-sensitive agent communication than the vast majority of current "ephemeral" storage solutions that simply ask users to trust a company.
 

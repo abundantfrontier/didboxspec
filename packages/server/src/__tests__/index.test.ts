@@ -24,7 +24,7 @@ async function signRequest(method: string, path: string, body: string, timestamp
 
 // NOTE (v0.7.0): Skipped due to test harness flakiness.
 // Use the @didbox/conformance package instead.
-describe.skip('didbox402 Protocol v0.4.0 Conformance', () => {
+describe.skip('didboxspec Protocol v0.4.0 Conformance', () => {
   
   beforeAll(async () => {
     await env.DB.prepare(`CREATE TABLE IF NOT EXISTS storage_records (id TEXT PRIMARY KEY, owner_hash TEXT NOT NULL, recipient_hash TEXT, size_bytes INTEGER NOT NULL, ciphertext_hash TEXT, created_at TEXT NOT NULL, expires_at TEXT NOT NULL)`).run();

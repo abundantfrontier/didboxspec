@@ -18,7 +18,7 @@ function isRealX402Challenge(paymentRequired: string | null): boolean {
   }
 }
 
-describe('didbox402: x402 (USDC) Conformance', () => {
+describe('didboxspec: x402 (USDC) Conformance', () => {
   test('Returns proper x402 402 challenge with valid structure', async () => {
     const body = storePayload('test-x402-structured');
     const res = await signedFetch('/store', { method: 'POST', body });

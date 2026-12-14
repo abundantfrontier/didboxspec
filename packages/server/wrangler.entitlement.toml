@@ -1,3 +1,6 @@
+# NOTE: the project/spec was renamed from "didbox402" to "didboxspec". The Cloudflare resource names below
+# (worker, D1, R2) intentionally keep the legacy "didbox402" prefix so the existing deployment keeps working.
+# Renaming them requires a deliberate data migration.
 name = "didbox402-entitlement"
 main = "src/index.ts"
 compatibility_date = "2024-05-11"

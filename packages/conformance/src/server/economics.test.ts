@@ -2,7 +2,7 @@ import { expect, test, describe } from 'vitest';
 
 const baseUrl = process.env.DIDBOX_URL || 'http://localhost:8787';
 
-describe('didbox402: Economics Conformance (v0.9.0)', () => {
+describe('didboxspec: Economics Conformance (v0.9.0)', () => {
   test('Advertises capabilities via .well-known', async () => {
     const res = await fetch(`${baseUrl}/.well-known/didbox-configuration`);
     expect(res.status).toBe(200);

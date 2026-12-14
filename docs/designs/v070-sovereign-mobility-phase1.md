@@ -34,7 +34,7 @@ This revised version incorporates the panel feedback while preserving the minima
 
 ## 1. Overview
 
-This document describes **Phase 1** of Sovereign Mobility for didbox402: the ability for a client to verifiably migrate a storage box from one node to another while preserving cryptographic sovereignty.
+This document describes **Phase 1** of Sovereign Mobility for didboxspec: the ability for a client to verifiably migrate a storage box from one node to another while preserving cryptographic sovereignty.
 
 ### Goals for Phase 1
 
@@ -54,7 +54,7 @@ This document describes **Phase 1** of Sovereign Mobility for didbox402: the abi
 
 ## 2. Problem Statement
 
-Clients need to move data between independent didbox402 nodes (different providers, regions, pricing, etc.).
+Clients need to move data between independent didboxspec nodes (different providers, regions, pricing, etc.).
 
 Key constraints:
 - The client must retain full control of their private keys at all times.
@@ -70,7 +70,7 @@ Key constraints:
 2. **Minimal Trust** — Node B only needs to trust the client in Phase 1.
 3. **Verifiability** — The client should be able to prove to third parties that they performed a legitimate migration.
 4. **Extensibility** — The design must allow Node B to optionally accept migration proofs in the future for better UX (matching remaining lease time, migration pricing, etc.).
-5. **Privacy** — A client should be able to migrate without Node B learning that the data came from another didbox402 node (unless the client chooses to disclose it).
+5. **Privacy** — A client should be able to migrate without Node B learning that the data came from another didboxspec node (unless the client chooses to disclose it).
 
 ---
 

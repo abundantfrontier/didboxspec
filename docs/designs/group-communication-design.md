@@ -1,4 +1,4 @@
-# Group Communication Design on didbox402
+# Group Communication Design on didboxspec
 
 **Status:** Draft (Exploratory / Future Direction)  
 **Target:** Post v0.7.0 (client-side pattern today; potential protocol extensions later)  
@@ -12,7 +12,7 @@
 
 ## 1. Overview
 
-This document describes a **client-side design pattern** for enabling secure, attributable group communication on top of the existing didbox402 protocol (v0.7.0 and later), without requiring any changes to the server or the core protocol.
+This document describes a **client-side design pattern** for enabling secure, attributable group communication on top of the existing didboxspec protocol (v0.7.0 and later), without requiring any changes to the server or the core protocol.
 
 The goal is to allow a group of people or autonomous agents to communicate through shared storage (inboxes) while preserving:
 
@@ -141,7 +141,7 @@ This keeps incentives aligned: people pay for the messages they contribute to th
 ### Privacy
 - The server sees only encrypted blobs and individual DIDs.
 - It cannot determine group membership or message content.
-- This satisfies the strongest interpretation of the didbox402 privacy model.
+- This satisfies the strongest interpretation of the didboxspec privacy model.
 
 ---
 
@@ -177,7 +177,7 @@ Until such a package exists, implementers can build this pattern directly on top
 
 - **Lease ownership & deletion**: Currently, only the original sender (or someone who can act as them) can easily extend or delete a message. Group-level deletion would require coordination.
 - **Spam / abuse**: A malicious group member can still post large or expensive messages that the group has to pay for. Social or cryptographic rate-limiting may be needed at the application layer.
-- **Key distribution protocol**: This design assumes some out-of-band or DIDComm-based key distribution. A standardized way to do this inside didbox402 inboxes would be valuable.
+- **Key distribution protocol**: This design assumes some out-of-band or DIDComm-based key distribution. A standardized way to do this inside didboxspec inboxes would be valuable.
 - **Read receipts / presence**: Not addressed by this design (would require additional messages or a separate presence mechanism).
 
 ---
@@ -197,7 +197,7 @@ For now, the recommendation is to keep the protocol surface small and push group
 
 **Conclusion**
 
-Group communication on didbox402 does **not** require server-side changes. By combining:
+Group communication on didboxspec does **not** require server-side changes. By combining:
 
 - Personal DIDs for signing (provenance)
 - A shared symmetric group key (confidentiality)
@@ -205,4 +205,4 @@ Group communication on didbox402 does **not** require server-side changes. By co
 
 …we can achieve secure, attributable, and economically fair group communication while preserving the core principle that **the server never sees anything**.
 
-This approach keeps didbox402 simple and sovereign while enabling powerful collaborative use cases for both humans and autonomous agents.
+This approach keeps didboxspec simple and sovereign while enabling powerful collaborative use cases for both humans and autonomous agents.

@@ -1,7 +1,7 @@
 import { describe, test, expect } from 'vitest';
 import { baseUrl, signedFetch, storePayload, testEntitlementKey } from './helpers';
 
-describe('didbox402: Micropayment Billing Guard (v0.9.0)', () => {
+describe('didboxspec: Micropayment Billing Guard (v0.9.0)', () => {
   test('Micropayment node returns 402 when only entitlement header is sent', async () => {
     let discovery: Record<string, unknown>;
     try {

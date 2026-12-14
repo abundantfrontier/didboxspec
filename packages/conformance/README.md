@@ -1,6 +1,6 @@
 # @didbox/conformance
 
-The official Protocol Conformance Suite for **didbox402** (v0.9.1).
+The official Protocol Conformance Suite for **didboxspec** (v0.9.1).
 
 > For information about test environment limitations and recommendations, see the root **[TESTING.md](../../TESTING.md)**.
 

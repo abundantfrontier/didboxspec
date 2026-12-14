@@ -2,7 +2,7 @@ import { expect, test, describe } from 'vitest';
 
 const baseUrl = process.env.DIDBOX_URL || 'http://localhost:8787';
 
-describe('didbox402: Delete Conformance (v0.8.0)', () => {
+describe('didboxspec: Delete Conformance (v0.8.0)', () => {
   test('Discovery advertises delete endpoint', async () => {
     const res = await fetch(`${baseUrl}/.well-known/didbox-configuration`);
     expect(res.status).toBe(200);

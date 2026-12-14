@@ -46,7 +46,7 @@ This plan has been executed. The following major deviations and improvements wer
 
 ## 1. Overview
 
-This document provided the detailed implementation plan for delivering the **Client SDK** components required to support **Sovereign Mobility Phase 1** in didbox402 v0.7.0.
+This document provided the detailed implementation plan for delivering the **Client SDK** components required to support **Sovereign Mobility Phase 1** in didboxspec v0.7.0.
 
 The focus was on enabling developers to:
 - Request a `Migration Proof` (`getMigrationProof()`) from a source node

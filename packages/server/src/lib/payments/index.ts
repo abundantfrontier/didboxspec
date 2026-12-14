@@ -202,7 +202,7 @@ export async function issueDualChallenge(c: any, amount: number) {
   const lightningProvider = getLightningProvider(c.env);
   const isRealL402 = !!c.env.ALBY_API_KEY;
 
-  const { bolt11, paymentHash } = await lightningProvider.createInvoice(amount, `didbox402 storage lease`);
+  const { bolt11, paymentHash } = await lightningProvider.createInvoice(amount, `didboxspec storage lease`);
 
   // L402 Token (v0.7.0 format)
   // - For real Alby: clean versioned token (no preimage embedded)
@@ -219,7 +219,7 @@ export async function issueDualChallenge(c: any, amount: number) {
       currency: "sats",
       issuedAt: now.toISOString(),
       expiresAt: tokenExpiresAt.toISOString(),
-      description: "didbox402 storage lease",
+      description: "didboxspec storage lease",
       singleUse: true,
       resource: "storage"
     };

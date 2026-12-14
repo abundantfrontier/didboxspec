@@ -1,10 +1,10 @@
-# Testing didbox402
+# Testing didboxspec
 
-This document explains how to run and interpret tests for the didbox402 reference implementation and conformance suite.
+This document explains how to run and interpret tests for the didboxspec reference implementation and conformance suite.
 
 ## Test Philosophy
 
-didbox402 has two layers of testing:
+didboxspec has two layers of testing:
 
 1. **Internal Unit & Integration Tests** (`packages/server`, `packages/sdk-*`)
    - Located in each package under `__tests__/`
@@ -12,7 +12,7 @@ didbox402 has two layers of testing:
    - These tests are **useful during development** but have known limitations in CI / automated environments.
 
 2. **Conformance Suite** (`packages/conformance`)
-   - This is the **authoritative** way to validate a didbox402 implementation.
+   - This is the **authoritative** way to validate a didboxspec implementation.
    - Can run against the reference server or any third-party node.
    - Recommended for releases, CI, and external implementers.
 

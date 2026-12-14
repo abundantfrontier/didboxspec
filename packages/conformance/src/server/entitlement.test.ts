@@ -39,7 +39,7 @@ async function entitledFetch(
   });
 }
 
-describe('didbox402: Enterprise Entitlement Conformance (v0.9.0)', () => {
+describe('didboxspec: Enterprise Entitlement Conformance (v0.9.0)', () => {
   test('Discovery advertises entitlement billing mode', async () => {
     const discovery = await getEntitlementDiscovery();
     if (!discovery || discovery.billing_mode !== 'entitlement') {

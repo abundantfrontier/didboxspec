@@ -1,13 +1,13 @@
-# Contributing to didbox402
+# Contributing to didboxspec
 
-Thank you for your interest in contributing to **didbox402**! We welcome contributions from the community to help make agent-native storage more secure, accessible, and interoperable.
+Thank you for your interest in contributing to **didboxspec**! We welcome contributions from the community to help make agent-native storage more secure, accessible, and interoperable.
 
 ## Getting Started
 
 ### 1. Set Up the Development Environment
 ```bash
-git clone https://github.com/adaptivefrontier/didbox402.git
-cd didbox402
+git clone https://github.com/abundantfrontier/didboxspec.git
+cd didboxspec
 npm install
 ```
 

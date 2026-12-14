@@ -2,7 +2,7 @@ import { expect, test, describe } from 'vitest';
 
 const baseUrl = process.env.DIDBOX_URL || 'http://localhost:8787';
 
-describe('didbox402: Storage Conformance (v0.8.0)', () => {
+describe('didboxspec: Storage Conformance (v0.8.0)', () => {
   test('Public /price responds with JSON', async () => {
     const res = await fetch(`${baseUrl}/price`);
     expect(res.headers.get('content-type')).toContain('application/json');

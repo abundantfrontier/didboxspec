@@ -39,7 +39,7 @@ See the [Implementation Plan](v070-client-sdk-migration-implementation-plan.md) 
 
 This document describes the design for the official TypeScript SDKs (`@didbox/sdk-core` and `@didbox/sdk-crypto`) to support **Sovereign Mobility Phase 1**.
 
-The goal is to give developers a safe, ergonomic way to interact with the new `POST /migrate/{storageId}/authorize` endpoint and to prepare for future enhanced migration flows, while staying consistent with the existing SDK design and the core principles of didbox402 (cryptographic sovereignty, client-driven key management, and verifiability).
+The goal is to give developers a safe, ergonomic way to interact with the new `POST /migrate/{storageId}/authorize` endpoint and to prepare for future enhanced migration flows, while staying consistent with the existing SDK design and the core principles of didboxspec (cryptographic sovereignty, client-driven key management, and verifiability).
 
 ---
 
@@ -213,4 +213,4 @@ The design supports the following without major breaking changes (as intended):
 
 ---
 
-*This design was successfully delivered as part of didbox402 v0.7.0.*
+*This design was successfully delivered as part of didboxspec v0.7.0.*

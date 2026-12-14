@@ -1,14 +1,14 @@
-# didbox402: The Open Protocol for Agentic Storage
+# didboxspec: The Open Protocol for Agentic Storage
 
 **"A vending machine for privacy."**
 
-didbox402 is an agent-native open protocol for ephemeral, paid, and verifiable storage. It enables autonomous software entities (agents, LLMs) to lease temporary storage "boxes" using Decentralized Identifiers (DIDs) and standardized micropayments (L402 & x402).
+didboxspec is an agent-native open protocol for ephemeral, paid, and verifiable storage. It enables autonomous software entities (agents, LLMs) to lease temporary storage "boxes" using Decentralized Identifiers (DIDs) and standardized micropayments (L402 & x402).
 
 ---
 
 ## Status: v0.8.0 (Spec Cleanup + Privacy Simplification)
 
-This repository serves as the definitive specification and reference ecosystem for the didbox402 standard.
+This repository serves as the definitive specification and reference ecosystem for the didboxspec standard.
 
 ### Core Features
 - **Ephemeral Leases:** Storage is a time-bound lease. Data is automatically purged upon expiration.
@@ -20,7 +20,7 @@ This repository serves as the definitive specification and reference ecosystem f
 ---
 
 ## Protocol vs. Product
-**didbox402 is an open protocol.** This repository contains the standards and the reference implementation. 
+**didboxspec is an open protocol.** This repository contains the standards and the reference implementation. 
 Commercial providers build production services on top of this protocol, offering high-durability storage, enterprise compliance, and advanced agent toolkits.
 
 ---
@@ -57,7 +57,7 @@ cd packages/server && npx wrangler dev
 - **[Formal Specification](PROTOCOL.md)**: The definitive rulebook.
 - **Cross-node movement**: Client-only (`retrieve` on source + `store` on destination). See PROTOCOL.md §5.5.
 - **[Group Communication Design](docs/designs/group-communication-design.md)**: Client-side pattern for secure group chat / shared state using individual DIDs + shared encryption keys (no server changes required).
-- **[Paid Content Distribution](docs/designs/paid-content-distribution-pattern.md)**: Off-protocol payments with private didbox402 delivery for independent journalism, research, and professional content.
+- **[Paid Content Distribution](docs/designs/paid-content-distribution-pattern.md)**: Off-protocol payments with private didboxspec delivery for independent journalism, research, and professional content.
 - **[Extension Points](docs/extensions.html)**: How to customize and commercialize.
 - **[Threat Model](docs/threat-model.html)**: Security considerations and mitigations.
 

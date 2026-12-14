@@ -3,7 +3,7 @@
 **Version:** v0.7.0  
 **Last Updated:** 2026-05-15
 
-This guide provides practical, production-oriented guidance for implementing the **x402** (USDC on Base) payment rail in a didbox402 node.
+This guide provides practical, production-oriented guidance for implementing the **x402** (USDC on Base) payment rail in a didboxspec node.
 
 ## 1. Official USDC Contract Addresses
 
@@ -148,6 +148,6 @@ USDC_CONTRACT_ADDRESS = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"  # optional
 **References**
 - Reference implementation: `packages/server/src/lib/payments/web3.ts`
 - PROTOCOL.md §4.3 – x402 Settlement Flow
-- didbox402 OpenAPI spec
+- didboxspec OpenAPI spec
 
 This guide will be expanded as more production operators share their experiences. Contributions welcome.
